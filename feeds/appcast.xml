@@ -3,6 +3,68 @@
   <channel>
     <title>Deepsync</title>
     <item>
+      <title>Deepsync 0.1.0 (v0.1.0-staging.10)</title>
+      <pubDate>Thu, 17 Dec 2026 16:09:20 +0000</pubDate>
+      <sparkle:version>552</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>staging</sparkle:channel>
+      <description><![CDATA[<pre>**Nightly build**: a release build that may still have bugs.
+
+### Highlights
+- **Faster file transfers**: dedicated mTLS-over-TCP bulk data channel (`bulk_tcp`) with pipelined I/O + SHA-256 and Android WifiLock
+- **Instant reconnects**: keeps mDNS seeds on network change, interrupts stalled dials immediately, server mDNS re-announce + 4 s liveness ping
+- **macOS 27.3 Live Activities**: circular progress donut for transfers (hands off finished receives to the draggable Receive Shelf), Screen Mirror/Share badge, and Pairing countdown
+- **macOS Receive Card**: added Dismiss button without cancelling active transfers
+- **Windows UI &amp; Installer**: macOS-style Devices sidebar, centered 720px layout, Add Device dialog, Hide my cursor toolbar toggle, fixed Extend reconnect, and new self-contained Windows Setup installer
+- **Android UI &amp; Battery**: macOS-style DeviceHeader &amp; single-line InlineNotice banners, smarter Lock/Unlock UX, Android 14+ / Samsung default-display screen share, and background battery/wakelock optimizations
+- **Idle efficiency**: lower wakeups, RAM, and battery across Core, macOS, Windows, and Android
+
+### Commits since v0.1.0-staging.9
+- windows: add self-contained Inno Setup installer packaging script
+- windows: add Hide my cursor toolbar toggle for Mac viewer
+- macos: remove Media Live Activity, hand off finished receives to draggable shelf; core: log bulk TCP transport
+- android: make entire DeviceHeader card clickable to open device menu
+- android: replace inline unlock setup note with toast on disabled Unlock tile
+- android: remove Set up unlock tile, keep Lock usable, show disabled Unlock with Mac settings hint
+- android: fill width and space-between device name and dropdown chevron
+- android: remove duplicate battery readout from DeviceHeader
+- android: show PC instead of Mac labels when selected computer is Windows
+- windows: restart stopped extend viewer when Mac re-offers Extend
+- macos: show progress donut + percent in minimal Menu Bar Live Activity pill
+- macos: Live Activity donut progress, USB/LAN badge, pairing countdown, and Computer popover transfers
+- macos: fix LiveActivities appex entry point (-e _NSExtensionMain + @main WidgetBundle)
+- macos: Live Activities for transfers, media/speaker and screen sessions (macOS 27.3+)
+- ui: rename to Pair other (link), remove duplicate pair controls, drop (Selected) tag
+- macos: tint Add Device sidebar icon with accent color
+- ui: add Add device button across macOS, Windows, and Android
+- android: streamline Samsung/Android 14+ screen-mirror consent and background launch
+- windows: avoid nested function call in DevicesPage x:Bind
+- android: macOS-style DeviceHeader and simplified InlineNotice banners
+- Reconnect: interrupt stalled dials on new addresses, keep mDNS seeds, re-announce servers, wire desktop network triggers, Android reconnect feedback
+- Windows: align window layout with the Mac app
+- android: keep Lock usable and guide Unlock setup before enrollment
+- macos: add dismiss button to receive shelf card
+- Android &amp; core efficiency: shut down mDNS daemon while connected, share Android Tokio runtime, eliminate 60fps Compose recomposition, debounce media notifs &amp; defer screen-off artwork
+- Security &amp; idle perf: harden bulk TCP; cut idle wakeups/RAM/battery across Core, Mac, Android, Windows
+- Transfers: add mTLS-over-TCP bulk channel, pipeline I/O+SHA256, fix QUIC CC/buffers, add Android WifiLock
+- Mac: placement test checks the card&#x27;s glass edge, not its shadow margin
+- Mac: show the receive card on the screen the pointer is on, not where the menu bar icon last was
+- Rust: run cargo fmt across the workspace so fmt --check passes
+- Windows: an ended share&#x27;s cleanup never stops a share that started after it
+- CLI: ignore the phone-bound PeerOs group message so the workspace builds
+- Bluetooth: report reader-side closes on the control thread; keep the interrupt flag in stop()
+- Transfers: only fail paused receives the core lost, not ones the PC will resume
+- Keep a replaced session&#x27;s capacity reject from failing the folder, atomically
+- Windows: release the shell app object, read the shelf token before disposal, stop only the ended share (re-audit 3)
+- Windows: keep the pairing error, honour swapped mouse buttons (re-audit #9, #10)
+- Windows: open received files as the desktop user for real (re-audit #1)
+- Windows screen share: a stale end can&#x27;t stop a newer session (re-audit #3)
+- Windows shelf: fix the file-identity check, long paths, folder links, stale sends (re-audit #2, #4, #5, #6, #7, #8)
+</pre>]]></description>
+      <enclosure url="https://github.com/Phiniqq724/deepsync-releases/releases/download/v0.1.0-staging.10/Deepsync-0.1.0-552.dmg" type="application/x-apple-diskimage" sparkle:edSignature="ji/22ktL7/5AGJqmGnvLL+C+Fi7MIwjxkkl9+3K+wHgxBoh669k2AdL43z8+Wajfhm8op3fNTZ1QZKYdD6EiBQ==" length="7673610"/>
+    </item>
+    <item>
       <title>Deepsync 0.1.0 (v0.1.0-staging.9)</title>
       <pubDate>Fri, 27 Nov 2026 00:39:41 +0000</pubDate>
       <sparkle:version>251</sparkle:version>
