@@ -1,0 +1,11 @@
+{
+  "staging": {
+    "buildNumber": 553,
+    "versionName": "0.1.0",
+    "url": "https://github.com/Phiniqq724/deepsync-releases/releases/download/v0.1.0-staging.10/Deepsync-0.1.0-553-win-x64-Setup.exe",
+    "sha256": "552f27879d03f0e061fe47560116c8942dd2d19c395444f7cd4900f0d56eae5d",
+    "size": 71250494,
+    "notes": "Nightly build v0.1.0-staging.10 (build 553) \u2014 includes in-app auto-updater, macOS-style layout, bulk TCP file transfers, instant reconnect, and Hide my cursor toggle.",
+    "publishedAt": "2026-12-17T16:17:36Z"
+  }
+}
